@@ -28,3 +28,5 @@ github项目地址 https://github.com/HDU-RASLab/HDU-RASLab.github.io
 2026年3月20日 - caoli - Update index.html （Robots添加奶龙机器人，图片尺寸调整）
 
 2026年5月25日 - caoli - Update memory.html （添加2023级同学毕业合照）
+
+2026年6月26日 - Chenkuangyi - Update people.html （更新2021级2022级已毕业本科生，添加2024级2025级本科生，更新2023级已毕业研究生）
